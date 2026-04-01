@@ -1,0 +1,64 @@
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/.venv
+backend/venv/
+backend/env/
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/dist/
+backend/build/
+backend/*.egg-info/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/ai/models/*.pkl
+backend/ai/models/*.joblib
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log
+frontend/yarn-debug.log
+frontend/yarn-error.log
+frontend/.DS_Store
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Database
+*.sql.bak
+*.sqlite
+*.db
+
+# Dependencies
+node_modules/
+.npm
+
+# Logs
+logs/
+*.log
+
+# Misc
+.env.local
+.env.*.local
+*.pid
+*.seed
+*.pid.lock

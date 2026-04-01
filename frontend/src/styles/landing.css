@@ -1,0 +1,106 @@
+/* Landing Page Styles */
+
+/* Navigation */
+nav {
+  border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+/* Hero Section */
+.hero-section {
+  @apply relative overflow-hidden pt-20 pb-32 md:pt-32 md:pb-48;
+}
+
+.hero-decoration {
+  @apply absolute inset-0 -z-10;
+}
+
+.hero-bg-primary {
+  @apply absolute top-0 right-0 w-96 h-96 rounded-full bg-primary/5 blur-3xl;
+}
+
+.hero-bg-secondary {
+  @apply absolute bottom-0 left-0 w-96 h-96 rounded-full bg-secondary/5 blur-3xl;
+}
+
+/* Stats Grid */
+.stats-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-8 text-center;
+}
+
+.stat-item {
+  @apply space-y-2;
+}
+
+.stat-value {
+  @apply text-4xl font-black text-primary mb-2;
+}
+
+.stat-label {
+  @apply text-on-surface-variant;
+}
+
+/* Feature Cards */
+.feature-card {
+  @apply flex gap-4;
+}
+
+.feature-icon {
+  @apply w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center flex-shrink-0;
+}
+
+.feature-content {
+  @apply space-y-2;
+}
+
+.feature-title {
+  @apply font-bold text-on-surface;
+}
+
+.feature-description {
+  @apply text-on-surface-variant;
+}
+
+/* CTA Section */
+.cta-section {
+  @apply py-20 bg-primary text-on-primary;
+}
+
+.cta-content {
+  @apply max-w-4xl mx-auto px-4 text-center;
+}
+
+/* Footer */
+footer {
+  @apply bg-surface-container-lowest border-t border-outline-variant/20 py-12;
+}
+
+.footer-column {
+  @apply space-y-2;
+}
+
+.footer-link {
+  @apply text-on-surface-variant text-sm hover:text-primary transition-colors;
+}
+
+.social-links {
+  @apply flex gap-4;
+}
+
+.social-link {
+  @apply w-10 h-10 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-white transition-all;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .stats-grid {
+    @apply grid-cols-1;
+  }
+
+  .feature-card {
+    @apply text-center flex-col items-center;
+  }
+
+  .feature-icon {
+    @apply mx-auto;
+  }
+}

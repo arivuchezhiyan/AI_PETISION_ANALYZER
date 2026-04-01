@@ -1,0 +1,297 @@
+/* SubmitPetition Form Styling */
+
+.step-connector {
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+.step-connector::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: currentColor;
+  border-radius: 9999px;
+  animation: fillConnector 0.6s ease-out forwards;
+}
+
+@keyframes fillConnector {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Form Control Styling */
+.petition-form {
+  max-width: 42rem;
+}
+
+.form-section {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.85));
+  backdrop-filter: blur(8px);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.form-section:hover {
+  border-color: rgba(0, 101, 101, 0.15);
+  box-shadow: 0 8px 32px rgba(0, 101, 101, 0.06);
+}
+
+/* Category Button States */
+.category-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.category-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.3), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.category-button:active::before {
+  opacity: 1;
+}
+
+/* Text Input Focus State Animation */
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  background-color: rgba(0, 101, 101, 0.02);
+}
+
+input[type="text"]::placeholder,
+textarea::placeholder {
+  transition: color 0.3s ease;
+}
+
+input[type="text"]:focus::placeholder,
+textarea:focus::placeholder {
+  color: rgba(0, 101, 101, 0.3);
+}
+
+/* Urgency Toggle Card */
+.urgency-card {
+  position: relative;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.4));
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 1rem;
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+.urgency-card:hover {
+  border-color: rgba(171, 53, 0, 0.2);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.6));
+}
+
+/* Upload Zone Styling */
+.upload-zone {
+  position: relative;
+  transition: all 0.3s ease;
+  border-radius: 1rem;
+}
+
+.upload-zone:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.upload-zone.active {
+  background-color: rgba(0, 101, 101, 0.05);
+  border-color: rgba(0, 101, 101, 0.3);
+}
+
+/* Icon Animation in Upload Zone */
+.upload-zone .material-symbols-outlined {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.upload-zone:hover .material-symbols-outlined {
+  transform: scale(1.15) rotate(2deg);
+}
+
+/* Remove File Button */
+.remove-file {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.2s ease;
+}
+
+.upload-item:hover .remove-file {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* CTA Button Styling */
+.submit-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.submit-button::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  left: 50%;
+  top: 0;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  transition: width 0.6s ease;
+}
+
+.submit-button:active::before {
+  width: 300%;
+}
+
+.submit-button:active {
+  transform: scale(0.98);
+}
+
+/* Draft Button States */
+.draft-button {
+  position: relative;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.draft-button:hover {
+  color: rgba(0, 101, 101, 1);
+  transform: translateX(4px);
+}
+
+/* Step Indicator */
+.step-wrapper {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.step-dot {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+}
+
+.step-dot.active {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 4px 12px rgba(0, 101, 101, 0.2);
+  }
+  50% {
+    box-shadow: 0 4px 24px rgba(0, 101, 101, 0.4);
+  }
+}
+
+/* Floating Label Effect */
+.floating-label {
+  position: relative;
+}
+
+.floating-label label {
+  position: relative;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(0, 0, 0, 0.6);
+  transition: all 0.3s ease;
+}
+
+.floating-label input:focus ~ label,
+.floating-label textarea:focus ~ label,
+.floating-label input:not(:placeholder-shown) ~ label,
+.floating-label textarea:not(:placeholder-shown) ~ label {
+  color: rgba(0, 101, 101, 1);
+  transform: translateY(-4px);
+}
+
+/* Stepper Hero Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-title {
+  animation: slideDown 0.5s ease-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .step-dot {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.75rem;
+  }
+
+  .step-wrapper {
+    margin-bottom: 2rem;
+  }
+
+  .category-grid {
+    gap: 0.75rem;
+  }
+
+  .upload-container {
+    gap: 1rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .glass-nav,
+  nav {
+    display: none;
+  }
+
+  .form-section {
+    box-shadow: none;
+    border: 1px solid #ccc;
+    page-break-inside: avoid;
+  }
+}

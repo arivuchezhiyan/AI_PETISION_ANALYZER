@@ -1,0 +1,67 @@
+/* Authentication Pages Styles */
+
+.authentication-card {
+  @apply bg-surface-container-lowest rounded-full p-1 shadow-2xl shadow-primary/5 relative overflow-hidden ring-1 ring-outline-variant/10;
+}
+
+.auth-toggle {
+  @apply relative flex items-center bg-surface-container rounded-full p-1 mb-2;
+}
+
+.toggle-tab {
+  @apply flex-1 text-center py-2.5 text-sm font-bold z-10 cursor-pointer select-none transition-colors duration-200;
+  color: #3e4949;
+}
+
+.toggle-tab.active {
+  color: #006565;
+}
+
+.toggle-indicator {
+  @apply absolute top-1 left-1 bottom-1 w-[calc(50%-4px)] bg-white rounded-full shadow-md transition-transform duration-300 ease-out z-0;
+  transform: translateX(0);
+}
+
+.toggle-indicator.moved {
+  transform: translateX(100%);
+}
+
+.form-container {
+  @apply px-6 pt-4 pb-8;
+}
+
+.auth-form {
+  @apply space-y-6;
+}
+
+/* Form Inputs with Icon Support */
+.form-control {
+  @apply w-full px-4 py-4 bg-surface-container-high border-none border-b-2 border-outline/20 focus:border-primary focus:ring-0 rounded-xl transition-all;
+}
+
+.form-control::placeholder {
+  @apply text-on-surface-variant/50;
+}
+
+.form-control:focus {
+  @apply border-primary;
+}
+
+.form-label {
+  @apply text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .authentication-card {
+    @apply rounded-3xl;
+  }
+
+  .auth-form {
+    @apply space-y-4;
+  }
+
+  .form-control {
+    @apply py-3 text-sm;
+  }
+}

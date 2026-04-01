@@ -1,0 +1,182 @@
+/* Dashboard Styles */
+
+.dashboard-banner {
+  @apply relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-primary-container p-8 md:p-12 text-white shadow-2xl shadow-primary/20;
+}
+
+.banner-decoration {
+  @apply absolute -right-20 -top-20 w-80 h-80 bg-white/10 rounded-full blur-3xl;
+}
+
+.banner-decoration-secondary {
+  @apply absolute -right-10 bottom-0 w-64 h-64 bg-secondary/20 rounded-full blur-2xl;
+}
+
+/* Petition Card */
+.petition-card {
+  @apply bg-surface shadow-xl shadow-surface-tint/5 border border-outline-variant rounded-3xl p-6 md:p-8;
+}
+
+.petition-header {
+  @apply flex flex-col md:flex-row justify-between items-start mb-8 gap-4;
+}
+
+.petition-id-badge {
+  @apply text-sm font-mono font-bold text-on-surface-variant;
+}
+
+.petition-category-badge {
+  @apply px-3 py-1 bg-secondary-container/20 text-on-secondary-container text-xs font-bold rounded-full uppercase tracking-wider;
+}
+
+.petition-title {
+  @apply text-2xl font-bold text-on-surface leading-tight;
+}
+
+.petition-date {
+  @apply text-on-surface-variant mt-2;
+}
+
+.petition-phase-box {
+  @apply bg-primary/5 px-4 py-2 rounded-xl;
+}
+
+/* Progress Stepper */
+.progress-stepper {
+  @apply relative py-8 px-4;
+}
+
+.stepper-background {
+  @apply absolute top-1/2 left-0 w-full h-1 bg-surface-container-highest -translate-y-1/2 rounded-full;
+}
+
+.stepper-fill {
+  @apply absolute top-1/2 left-0 h-1 bg-primary -translate-y-1/2 rounded-full transition-all duration-500;
+}
+
+.stepper-steps {
+  @apply relative flex justify-between;
+}
+
+.stepper-step {
+  @apply flex flex-col items-center gap-3;
+}
+
+.stepper-dot {
+  @apply w-10 h-10 rounded-full flex items-center justify-center shadow-lg ring-4 ring-surface-container-lowest z-10;
+}
+
+.stepper-dot.active {
+  @apply bg-primary text-on-primary shadow-primary/30;
+}
+
+.stepper-dot.pending {
+  @apply bg-surface-container-highest text-outline;
+}
+
+.stepper-label {
+  @apply text-xs font-bold;
+}
+
+.stepper-label.active {
+  @apply text-primary;
+}
+
+/* Record Items */
+.record-item {
+  @apply bg-surface-container-low hover:bg-surface-container-lowest p-5 rounded-2xl flex items-center justify-between transition-all duration-300 cursor-pointer;
+}
+
+.record-icon {
+  @apply w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary;
+}
+
+.record-content {
+  @apply flex gap-5 items-center;
+}
+
+.record-id {
+  @apply text-xs font-mono font-medium text-outline;
+}
+
+.record-title {
+  @apply font-bold text-on-surface;
+}
+
+.record-meta {
+  @apply text-xs text-on-surface-variant;
+}
+
+.record-status {
+  @apply inline-flex items-center px-3 py-1 rounded-full bg-green-100 text-green-700 text-[10px] font-black uppercase;
+}
+
+/* CTA Card */
+.cta-card {
+  @apply bg-secondary rounded-3xl p-8 text-white shadow-xl shadow-secondary/20 relative overflow-hidden;
+}
+
+.cta-icon {
+  @apply absolute -bottom-6 -right-6 text-white/10 rotate-12 group-hover:rotate-0 transition-transform duration-500;
+}
+
+/* Stats Card */
+.stats-card {
+  @apply bg-surface-container-low rounded-3xl p-6 space-y-6;
+}
+
+.stat-box {
+  @apply bg-surface-container-lowest p-4 rounded-2xl;
+}
+
+.stat-value {
+  @apply text-3xl font-black text-primary;
+}
+
+.stat-label {
+  @apply block text-xs font-bold text-outline-variant uppercase mt-1;
+}
+
+.verified-box {
+  @apply bg-primary/5 rounded-2xl p-4 flex items-center gap-4;
+}
+
+.verified-icon {
+  @apply w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary;
+}
+
+/* Navigation */
+.nav-item {
+  @apply flex flex-col items-center justify-center py-1 px-3 rounded-lg transition-all duration-200;
+}
+
+.nav-item.active {
+  @apply text-primary bg-primary/10;
+}
+
+.nav-item:not(.active) {
+  @apply text-on-surface-variant hover:text-primary;
+}
+
+.nav-item span.material-symbols-outlined {
+  @apply text-2xl;
+}
+
+.nav-item .text-xs {
+  @apply block text-[11px] font-medium tracking-wide uppercase;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .petition-header {
+    @apply flex-col;
+  }
+
+  .stepper-steps {
+    @apply gap-2;
+  }
+
+  .record-item {
+    @apply flex-col items-start gap-4;
+  }
+}
